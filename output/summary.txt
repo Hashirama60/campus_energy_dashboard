@@ -1,0 +1,6 @@
+
+Executive Summary:
+- Total Campus Consumption: 335672.70 kWh
+- Highest-Consuming Building: BuildingD
+- Peak Load Time: 2023-12-31 00:00:00
+- Weekly Trends: Average weekly consumption ranges from 97.50 to 150.95 kWh
